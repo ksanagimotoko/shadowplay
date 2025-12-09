@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:05,500
+Baby kangaroos are very small when they are born and grow up inside their mother's pouch.
+
+2
+00:00:05,500 --> 00:00:11,568
+They drink milk and grow bigger until they are ready to jump out and live independently.
